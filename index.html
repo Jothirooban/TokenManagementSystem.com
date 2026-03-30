@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TokenFlow - Streamline Your Queue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">TOKENFLOW</div> 
+        <nav>
+            <a href="#" onclick="showSection('home')">Home</a>
+            <a href="#" onclick="showSection('register')">Register</a>
+            <a href="#" onclick="showSection('status')">Status</a>
+            <a href="#" onclick="showSection('contact')">Contact</a> 
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="active">
+            <div class="hero">
+                <h1>Streamline Your Queue, Effortlessly</h1> 
+                <button class="btn-primary" onclick="showSection('register')">Get Your Token Now</button>
+            </div>
+        </section>
+
+        <section id="register">
+            <div class="card">
+                <h2>Register for your Smart Token</h2>
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" id="userName" placeholder="Enter your name">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="userPhone" placeholder="Enter phone number">
+                </div>
+                <button class="btn-action" onclick="generateToken()">GENERATE TOKEN</button>
+                <div id="tokenDisplay" class="result"></div>
+            </div>
+        </section>
+
+        <section id="status">
+            <h2>LIVE TOKEN STATUS</h2>
+            <div class="status-container">
+                <div class="status-box blue">
+                    <p>NOW SERVING</p>
+                    <span id="nowServing">01</span>
+                </div>
+                <div class="status-box light-blue">
+                    <p>NEXT TOKEN</p>
+                    <span id="nextToken">02</span>
+                </div>
+            </div>
+            <div class="search-bar">
+                <input type="text" placeholder="Enter your Token Number (e.g., T120)">
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="card">
+                <h2>Contact Us</h2>
+                <p><strong>Contact Person:</strong> Jayakumar</p>
+                <p><strong>Phone:</strong>7845673894</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
